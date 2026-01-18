@@ -29,3 +29,21 @@ You have the flexibility to customize parameters in `inputs/config.py` 🧬
    Configure your proxies with the *ANY* (socks, http/s, ...) format in `inputs/proxies.txt` 🌐
 
    ![Proxy Configuration](https://github.com/MsLolita/VeloData/assets/58307006/a2c95484-52b6-497a-b89e-73b89d953d8c)
+
+### Withdraw all USDC 💸
+
+Use `withdraw_usdc.py` to request a full USDC withdrawal for every account listed in `inputs/accounts.txt`.
+
+Configure the withdrawal in `inputs/config.py`:
+
+* `WITHDRAW_ADDRESS` - destination wallet address.
+* `WITHDRAW_BLOCKCHAIN` - network name (e.g., `Solana`).
+* `WITHDRAW_MIN_USDC` - minimum USDC balance required to trigger a withdrawal.
+* `WITHDRAW_TWO_FACTOR_TOKEN` - optional 2FA token if required.
+* `WITHDRAW_CLIENT_ID` - optional client id for the request.
+
+Run:
+
+```bash
+python withdraw_usdc.py
+```
