@@ -15,6 +15,11 @@ ALLOWED_ASSETS = ["SOL_USDC", "PYTH_USDC", "JTO_USDC", "HNT_USDC", "MOBILE_USDC"
 # DEPTH of limit order to trade as market order
 DEPTH = 3  # 1-20, optimal - 3-5, recommend up to 10, bigger depth = better market order but more slippage
 
+WITHDRAW_ADDRESS = ""  # wallet address to withdraw USDC to
+WITHDRAW_BLOCKCHAIN = "Solana"  # supported by Backpack, e.g. Solana, Ethereum
+WITHDRAW_MIN_USDC = 0  # minimal USDC balance required to initiate a withdrawal
+WITHDRAW_TWO_FACTOR_TOKEN = ""  # optional 2FA token if withdrawals require it
+WITHDRAW_CLIENT_ID = None  # optional client id for withdrawal requests
 
 
 
